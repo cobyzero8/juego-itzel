@@ -1,124 +1,137 @@
-// ingles/nivel8.js - Level 8: Mastery Pro C2 (Fluidez Total, Modismos y Maestría)
+/* ============================================================
+   LEVEL 8: MASTERY PRO C2 - RETO FINAL EXPERTO PARA ITZEL
+   Archivo: js/ingles_nivel8.js
+   ============================================================ */
+
 const inglesNivel8 = {
-    id: 8,
-    nombre: "Level 8: Mastery Pro C2 (Cima y Fluidez Total)",
-
     retos: [
-        // --- 1. MODISMOS Y EXPRESIONES NATIVAS (IDIOMS) ---
         {
-            area: "Vocabulary 🗣️",
-            dibujo: "🌧️🐱🐕",
-            audioIngles: "It is raining cats and dogs",
-            fonetica: "/it is réining cats and dogs/",
-            pregunta: "En inglés, cuando cae una tormenta con muchísima lluvia y tempestad, los nativos dicen 'It is raining cats and dogs'. ¿Qué significa realmente?",
-            opciones: ["Llueve a cántaros / Llueve muchísimo", "Están cayendo animales del cielo", "Hay un refugio de mascotas", "El clima está templado y soleado"],
+            area: "👑 Mastery Pro C2 • Contexto",
+            dibujo: "🧠⚡📚",
+            audioIngles: "Although Itzel felt tired, she finished her challenging project with Nazareth and Amira.",
+            fonetica: "/ɔːlˈðoʊ ˈɪtsɛl fɛlt ˈtaɪərd, ʃiː ˈfɪnɪʃt hɜːr ˈtʃælɪndʒɪŋ ˈprɒdʒɛkt wɪð ˈnæzrɛθ ænd əˈmiːrə/",
+            pregunta: "What does 'Although' express in this sentence?",
+            opciones: [
+                "A contrast between feeling tired and still finishing",
+                "A reason why she slept early",
+                "A place inside the school",
+                "A future plan for next year"
+            ],
             correcta: 0,
-            pista: "Es una expresión idiomática (idiom) muy famosa para decir que llueve muy fuerte.",
-            explicacion: "'It is raining cats and dogs' significa 'Llueve a cántaros / Llueve fuertemente'."
+            pista: "'Although' introduces an unexpected contrast (tired vs. finished anyway).",
+            explicacion: "'Although' shows contrast: even though she felt tired, she completed the project."
         },
         {
-            area: "Vocabulary 🗣️",
-            dibujo: "🧩💡✨",
-            audioIngles: "A piece of cake",
-            fonetica: "/a pís of kéik/",
-            pregunta: "Cuando un reto de matemáticas o un examen de inglés te sale facilísimo, ¿qué frase usas en inglés ('A piece of cake')?",
-            opciones: ["Es pan comido / ¡Está facilísimo!", "Es un pastel muy dulce", "No tengo hambre", "El pastel se quemó"],
+            area: "👑 Mastery Pro C2 • Inferencia",
+            dibujo: "🔍🕵🏽‍♀️💡",
+            audioIngles: "Celina double-checked every answer before handing in the exam, knowing that rushing causes mistakes.",
+            fonetica: "/səˈliːnə ˌdʌbəlˈtʃɛkt ˈɛvri ˈænsər bɪˈfɔːr ˈhændɪn ɪn ði ɪɡˈzæm/",
+            pregunta: "What can we infer about Celina's study habit?",
+            opciones: [
+                "She is careful and reviews her work before submitting",
+                "She always guesses without reading",
+                "She forgot her pencil at home",
+                "She finished before reading the instructions"
+            ],
             correcta: 0,
-            pista: Literalmente significa 'un trozo de pastel', pero se usa cuando algo es muy fácil.",
-            explicacion: "'A piece of cake' significa 'Es pan comido / Sumamente fácil'."
+            pista: "Look at 'double-checked every answer' and 'rushing causes mistakes'.",
+            explicacion: "Double-checking answers shows she works carefully and avoids rushing."
         },
         {
-            area: "Vocabulary 🗣️",
-            dibujo: "🌙⚡once in a...",
-            audioIngles: "Once in a blue moon",
-            fonetica: "/wans in a blú mún/",
-            pregunta: "¿Qué significa cuando dices que algo pasa 'Once in a blue moon'?",
-            opciones: ["Pasa muy raras veces / Casi nunca", "Pasa todas las noches", "Ocurre cada hora", "Sucede cuando hay luna llena de color azul"],
+            area: "👑 Mastery Pro C2 • Vocabulario Avanzado",
+            dibujo: "🌱🤝🌍",
+            audioIngles: "Francis encouraged Aytana to persevere when the math puzzle seemed impossible at first.",
+            fonetica: "/ˈfrænsɪs ɪnˈkʌrɪdʒd aɪˈtænə tuː ˌpɜːrsɪˈvɪr wɛn ðə mæθ ˈpʌzəl siːmd ɪmˈpɒsəbəl/",
+            pregunta: "In this context, what does 'persevere' mean?",
+            opciones: [
+                "Keep trying despite difficulty",
+                "Give up immediately",
+                "Hide the puzzle in a drawer",
+                "Change the subject completely"
+            ],
             correcta: 0,
-            pista: "La luna azul ocurre muy de vez en cuando.",
-            explicacion: "'Once in a blue moon' significa 'Muy de vez en cuando / Raras veces'."
+            pista: "The puzzle seemed impossible at first, yet she was encouraged to keep going.",
+            explicacion: "'Persevere' means continuing steadily despite challenges or obstacles."
         },
         {
-            area: "Vocabulary 🗣️",
-            dibujo: "🦉🌙✨",
-            audioIngles: "Night owl",
-            fonetica: "/náit ául/",
-            pregunta: "A las personas que les gusta estudiar o trabajar hasta tarde por la noche se les llama 'Night owls'. ¿Cómo se traduce?",
-            opciones: ["Búho nocturno (persona noctámbula)", "Pájaro carpintero", "Gato dormilón", "Águila veloz"],
+            area: "👑 Mastery Pro C2 • Tiempos Verbales",
+            dibujo: "⏳🚀✨",
+            audioIngles: "By the time Coby arrived home, Itzel had already solved all the difficult riddles.",
+            fonetica: "/baɪ ðə taɪm ˈkoʊbi əˈraɪvd hoʊm, ˈɪtsɛl hæd ɔːlˈrɛdi sɒlvd ɔːl ðə ˈdɪfɪkəlt ˈrɪdəlz/",
+            pregunta: "Which action happened first in the past?",
+            opciones: [
+                "Itzel solved the riddles before Coby arrived",
+                "Coby solved the riddles after arriving",
+                "They went to sleep at the same second",
+                "The riddles were never solved"
+            ],
             correcta: 0,
-            pista: "'Owl' es búho y 'night' es noche.",
-            explicacion: "'Night owl' se refiere a una persona noctámbula que rinde de noche."
+            pista: "'Had already solved' (past perfect) happened before 'arrived' (simple past).",
+            explicacion: "Itzel had already solved the riddles prior to Coby arriving home."
         },
         {
-            area: "Grammar 🧩",
-            dibujo: "🎯🏆🚀",
-            audioIngles: "The ball is in your court",
-            fonetica: "/de bol is in iur cort/",
-            pregunta: "Cuando en una discusión o decisión ahora te toca a ti dar el siguiente paso, ¿qué significa 'The ball is in your court'?",
-            opciones: ["La pelota está en tu cancha / Ahora te toca decidir a ti", "Juguemos tenis en la tarde", "Perdimos el partido", "El balón se cayó al agua"],
+            area: "👑 Mastery Pro C2 • Precisión",
+            dibujo: "🎯⚖️🗣️",
+            audioIngles: "Not only did Itzel solve the hardest level, but she also explained the trick clearly.",
+            fonetica: "/nɒt ˈoʊnli dɪd ˈɪtsɛl sɒlv ðə ˈhɑːrdɪst ˈlɛvəl, bʌt ʃiː ˈɔːlsoʊ ɪkˈspleɪnd ðə trɪk ˈklɪrli/",
+            pregunta: "What is the speaker emphasizing?",
+            opciones: [
+                "She both solved the hard level and explained it clearly",
+                "She only listened without speaking",
+                "The level was easier than Level 1",
+                "She could not explain how she did it"
+            ],
             correcta: 0,
-            pista: "Viene del tenis: cuando la pelota pasa a tu lado de la cancha, debes responder.",
-            explicacion: "'The ball is in your court' significa 'Ahora te toca a ti decidir o actuar'."
-        },
-
-        // --- 2. MAESTRÍA Y CIERRE TRIUNFAL ---
-        {
-            area: "Reading 📘",
-            dibujo: "🌟📚👑",
-            audioIngles: "Mastering a new language unlocks infinite opportunities around the world",
-            fonetica: "/mástering a niú lánguage anlocks ínfinit oportiúnities aráund de uérld/",
-            textoLectura: "Mastering a new language unlocks infinite opportunities around the world",
-            pregunta: "Según la lectura final, ¿qué abre el dominar un nuevo idioma ('mastering a new language')?",
-            opciones: ["Oportunidades infinitas alrededor del mundo", "Las puertas de la escuela solamente", "Los libros de historia antigua", "Los candados de las puertas"],
-            correcta: 0,
-            pista: "'Unlocks infinite opportunities' son oportunidades infinitas.",
-            explicacion: "'Dominar un nuevo idioma abre oportunidades infinitas alrededor del mundo'."
+            pista: "'Not only ... but also ...' adds a second impressive achievement.",
+            explicacion: "She achieved two things: solving the hardest level and explaining it clearly."
         },
         {
-            area: "Vocabulary 🗣️",
-            dibujo: "🚀🌌✨",
-            audioIngles: "Reach for the stars and never settle for less than your best",
-            fonetica: "/rích for de stars and néver sétle for les dan iur best/",
-            pregunta: "¿Qué inspirador consejo nos da esta hermosa frase final en inglés?",
-            opciones: ["Alcanza las estrellas y nunca te conformes con menos que tu mejor esfuerzo", "No mires hacia arriba jamás", "Quédate sentado sin intentar nada", "Las estrellas están muy lejos"],
+            area: "👑 Mastery Pro C2 • Significado",
+            dibujo: "🧩🔥🏆",
+            audioIngles: "Unless you test your strategy on tricky problems, you won't know if it truly works.",
+            fonetica: "/ənˈlɛs juː tɛst jʊər ˈstrætədʒi ɒn ˈtrɪki ˈprɒbləmz, juː woʊnt noʊ ɪf ɪt ˈtruːli wɜːrks/",
+            pregunta: "What does 'Unless you test your strategy...' mean?",
+            opciones: [
+                "If you do NOT test your strategy, you won't know if it works",
+                "Testing a strategy always fails",
+                "You never need to test a strategy",
+                "Strategy means guessing randomly"
+            ],
             correcta: 0,
-            pista: "'Reach for the stars' es apunta a lo más alto.",
-            explicacion: "'Alcanza las estrellas y nunca te conformes con menos que tu mejor esfuerzo'."
+            pista: "'Unless' works like 'If ... not'.",
+            explicacion: "'Unless' means except on the condition that you test your strategy."
         },
         {
-            area: "Vocabulary 🗣️",
-            dibujo: "🧠💡🌍",
-            audioIngles: "Language is the roadmap of a culture. It tells you where its people come from",
-            fonetica: "/lánguage is de rúdmap of a cálchur. It tels iú uér its píople cam fram/",
-            textoLectura: "Language is the roadmap of a culture. It tells you where its people come from",
-            pregunta: "¿Cómo define la lectura al lenguaje humano en relación con la cultura?",
-            opciones: ["Como el mapa de ruta de una cultura que nos dice de dónde viene su gente", "Como un conjunto de reglas aburridas sin historia", "Como un ruido que no tiene significado", "Como un libro de matemáticas"],
+            area: "👑 Mastery Pro C2 • Conectores",
+            dibujo: "📖➡️🌟",
+            audioIngles: "Consequently, practicing a little every day makes complex topics much easier to master.",
+            fonetica: "/ˈkɒnsɪkwəntli, ˈpræktɪsɪŋ ə ˈlɪtəl ˈɛvri deɪ meɪks ˈkɒmplɛks ˈtɒpɪks mʌtʃ ˈiːziər tuː ˈmæstər/",
+            pregunta: "How does 'Consequently' connect the ideas?",
+            opciones: [
+                "It introduces a result of daily practice",
+                "It introduces a random unrelated topic",
+                "It cancels the previous sentence",
+                "It asks a direct question"
+            ],
             correcta: 0,
-            pista: "'Roadmap of a culture' es el mapa de ruta de una cultura.",
-            explicacion: "'El lenguaje es el mapa de ruta de una cultura. Te dice de dónde viene su gente'."
+            pista: "'Consequently' points to the outcome or result.",
+            explicacion: "'Consequently' shows that mastering complex topics is a result of regular practice."
         },
         {
-            area: "Reading 📘",
-            dibujo: "💖🎉🌟",
-            audioIngles: "Your dedication, curiosity, and effort are truly admirable",
-            fonetica: "/iur dedikeishon, kiuriósiti, and éfort ar trúli ádmirabol/",
-            textoLectura: "Your dedication, curiosity, and effort are truly admirable",
-            pregunta: "Al ver todo tu empeño en la academia, ¿qué reconoce esta frase sobre ti?",
-            opciones: ["Que tu dedicación, curiosidad y esfuerzo son verdaderamente admirables", "Que no estudiaste lo suficiente", "Que el inglés es muy difícil", "Que es hora de apagar la computadora"],
+            area: "👑 Mastery Pro C2 • Reto Final",
+            dibujo: "👑🎓💫",
+            audioIngles: "If Itzel keeps tackling tough challenges with confidence, no goal will be out of reach.",
+            fonetica: "/ɪf ˈɪtsɛl kiːps ˈtækəlɪŋ tʌf ˈtʃælɪndʒɪz wɪð ˈkɒnfɪdəns, noʊ ɡoʊl wɪl biː aʊt əv riːtʃ/",
+            pregunta: "What does 'no goal will be out of reach' mean?",
+            opciones: [
+                "Every goal becomes achievable with confidence and effort",
+                "All goals are impossible to touch",
+                "Goals are hidden on a high shelf",
+                "She should stop setting goals"
+            ],
             correcta: 0,
-            pista: "'Dedication, curiosity, and effort' son dedicación, curiosidad y esfuerzo.",
-            explicacion: "'Tu dedicación, curiosidad y esfuerzo son verdaderamente admirables'."
-        },
-        {
-            area: "Vocabulary 🗣️",
-            dibujo: "🏆👑🎉🚀",
-            audioIngles: "Congratulations! You completed the entire English Academy with mastery",
-            fonetica: "/congratuleishons! iú complíted de entáire ínglish académi uid másteri/",
-            pregunta: "¡IMPRESIÓNANTE! Llegaste al último reto del Nivel 8. ¿Qué te grita la voz con orgullo?",
-            opciones: ["¡Felicitaciones! Completaste toda la Academia de Inglés con maestría", "Fallaste en el último momento", "Vuelve a empezar desde el nivel uno", "Cierra la aplicación"],
-            correcta: 0,
-            pista: "'Congratulations' es felicitaciones y 'mastery' es maestría.",
-            explicacion: "'¡Felicitaciones! ¡Completaste toda la Academia de Inglés con maestría!'."
+            pista: "Being 'within reach' means achievable; 'no goal ... out of reach' means goals can be achieved.",
+            explicacion: "With confidence and persistence, her goals are achievable."
         }
     ]
 };
